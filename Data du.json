@@ -1,0 +1,954 @@
+{
+  "university": "Delta University for Science and Technology",
+
+  "transport": {
+    "bus_system": {
+      "days": "Daily except Friday",
+      "cities": [
+        "Mansoura",
+        "El Mahalla El Kubra",
+        "Talkha",
+        "Gamasa",
+        "Tanta"
+      ],
+      "departure_times": [
+        "07:00 AM",
+        "10:00 AM",
+        "01:00 PM"
+      ],
+      "return_times": [
+        "12:00 PM",
+        "01:00 PM",
+        "02:00 PM",
+        "03:00 PM",
+        "04:00 PM"
+      ]
+    }
+  },
+
+  "academic": {
+    "faculty": "Artificial Intelligence",
+    "semester": "Spring 2025-2026",
+
+    "labs_schedule": [
+      {
+        "lab_name": "Computer Lab 1 (410)",
+        "schedule": [
+          {
+            "day": "Saturday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Modeling and Simulation",
+                "subgroup": "B2",
+                "staff": "Doaa Mostafa Ibrahim Darwish"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "A2",
+                "staff": "Doaa Mostafa Ibrahim Darwish"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "A1",
+                "staff": "Doaa Mostafa Ibrahim Darwish"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Cyber-Physical Systems",
+                "subgroup": "A1",
+                "staff": "Manar Sayed Muhammad Awad Abu Al-Saud"
+              }
+            ]
+          },
+          {
+            "day": "Sunday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Modeling and Simulation",
+                "subgroup": "D2",
+                "staff": "Mariam Mohamed el dessouky"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "D5",
+                "staff": "Mariam Mohamed Elmonshedy"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Modeling and Simulation",
+                "subgroup": "A5",
+                "staff": "Mariam Mohamed Elmonshedy"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "D3",
+                "staff": "Aya El-sayed El-metwally"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Modeling and Simulation",
+                "subgroup": "C5",
+                "staff": "Doaa Mostafa Ibrahim Darwish"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Biometrics",
+                "subgroup": "A3",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              }
+            ]
+          },
+          {
+            "day": "Monday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "B4",
+                "staff": "walaa yahia ibrahem elmetwaly"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "B5",
+                "staff": "Aya El-sayed El-metwally"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Modeling and Simulation",
+                "subgroup": "C3",
+                "staff": "Aya El-sayed El-metwally"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "A4",
+                "staff": "Aya El-sayed El-metwally"
+              }
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "sessions": [
+              {
+                "time": "10:15-11:45",
+                "course": "Database Management Systems",
+                "subgroup": "G4",
+                "staff": "Doaa Mostafa Ibrahim Darwish"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Database Management Systems",
+                "subgroup": "A3",
+                "staff": "Doaa Mostafa Ibrahim Darwish"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "B1",
+                "staff": "Ethar Ibrahim Mohammed Ibrahim Elsawaah"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "C5",
+                "staff": "Ethar Ibrahim Mohammed Ibrahim Elsawaah"
+              }
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "C3",
+                "staff": "Ethar Ibrahim Mohammed Ibrahim Elsawaah"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "D4",
+                "staff": "FARAH AYMAN ABDALBASSIR FI"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "G5",
+                "staff": "FARAH AYMAN ABDALBASSIR FI"
+              }
+            ]
+          },
+          {
+            "day": "Thursday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "A2",
+                "staff": "FARAH AYMAN ABDALBASSIR FI"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "C4",
+                "staff": "mona anwar mohamed elbirosy"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "B2",
+                "staff": "FARAH AYMAN ABDALBASSIR FI"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "lab_name": "Computer Lab 3 (412)",
+        "schedule": [
+          {
+            "day": "Saturday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "D2",
+                "staff": "Aya mohamed ibraim A"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "D5",
+                "staff": "Aya mohamed ibraim A"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Modeling and Simulation",
+                "subgroup": "D4",
+                "staff": "Mariam mohamed el dessouky"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "A2",
+                "staff": "Aya mohamed ibraim A"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "F5",
+                "staff": "walaa yahia ibrahem elmetwaly"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "F3",
+                "staff": "walaa yahia ibrahem elmetwaly"
+              }
+            ]
+          },
+          {
+            "day": "Sunday",
+            "sessions": [
+              {
+                "time": "10:15-11:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "G1",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "A4",
+                "staff": "Aya Mohamed ibraim A"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "A5",
+                "staff": "Aya Mohamed ibraim A"
+              }
+            ]
+          },
+          {
+            "day": "Monday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "C5",
+                "staff": "Shady Emad Ahmed Shousha"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "B5",
+                "staff": "Shady Emad Ahmed Shousha"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "D3",
+                "staff": "Shady Emad Ahmed Shousha"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Artificial Intelligence Programming Languages",
+                "subgroup": "A1",
+                "staff": "Shady Emad Ahmed Shousha"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "G1",
+                "staff": "mona anwar mohamed elbirosy"
+              }
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Database Management Systems",
+                "subgroup": "D4",
+                "staff": "mema gamal abd elkader"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Embedded Systems and Automation",
+                "subgroup": "A1 Cyber",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Embedded Systems and Automation",
+                "subgroup": "A3, A1 AI Cyber",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Database Management Systems",
+                "subgroup": "G2",
+                "staff": "mema gamal abd elkader"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Computational Neuroscience",
+                "subgroup": "A1 Cyber",
+                "staff": "mariam wagia"
+              }
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "sessions": [
+              {
+                "time": "16:15-17:45",
+                "course": "Computer Security and Cryptography",
+                "subgroup": "A2",
+                "staff": "Hadeer Mohamed Sherif Elsayed Mohamad"
+              }
+            ]
+          },
+          {
+            "day": "Thursday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "D3",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "E3",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "A1",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Human Computer Interaction",
+                "subgroup": "A1 Cyber",
+                "staff": "marwa mohammed moham"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "lab_name": "Computer Lab 5 (420)",
+        "schedule": [
+          {
+            "day": "Saturday",
+            "sessions": [
+              {
+                "time": "10:15-11:45",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "C1",
+                "staff": "Khaled Mohamad Abdel ati"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "B2",
+                "staff": "Manar Sayed Mohammed"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "A4",
+                "staff": "Khaled Mohamad Abdel ati"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "C4",
+                "staff": "Khaled Mohamad Abdel ati"
+              }
+            ]
+          },
+          {
+            "day": "Sunday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Applied Genomic Technologies",
+                "subgroup": "A4 Bio",
+                "staff": "Seham Gamal Ahmad Emal"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Computer Architecture",
+                "subgroup": "C5",
+                "staff": "Nouran Emad El-Nemr"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Computer Architecture",
+                "subgroup": "G1",
+                "staff": "Donya Mohamed Abd-alhalim"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Computer Architecture",
+                "subgroup": "D4",
+                "staff": "Nouran Emad El-Nemr"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Architecture",
+                "subgroup": "A1",
+                "staff": "Donya Mohamed Abd-alhalim"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Computer Architecture",
+                "subgroup": "C4",
+                "staff": "Donya Mohamed Abd-alhalim"
+              }
+            ]
+          },
+          {
+            "day": "Monday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Computer Architecture",
+                "subgroup": "B4",
+                "staff": "Donya Mohamed Abd-alhalim"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Computer Architecture",
+                "subgroup": "D3",
+                "staff": "Donya Mohamed Abd-alhalim"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "D1",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Architecture",
+                "subgroup": "A5",
+                "staff": "Donya Mohamed Abd-alhalim"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "C2",
+                "staff": "ahmed mohamed fekry hanha"
+              }
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Structural Programming",
+                "subgroup": "A2",
+                "staff": "Kareem Adel Mohamed Omar"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "E1",
+                "staff": "Kareem Adel Mohamed Omar"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Structural Programming",
+                "subgroup": "E3",
+                "staff": "Kareem Adel Mohamed Omar"
+              }
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Structural Programming",
+                "subgroup": "G2",
+                "staff": "renad mohamed mahmoud elsayed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "A5",
+                "staff": "renad mohamed mahmoud elsayed"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Structural Programming",
+                "subgroup": "D5",
+                "staff": "renad mohamed mahmoud elsayed"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computational Biology",
+                "subgroup": "A3",
+                "staff": "Kareem Adel Mohamed Omar"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "lab_name": "Computer Lab 6 (421)",
+        "schedule": [
+          {
+            "day": "Saturday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "B1",
+                "staff": "Manar Sayed Mohammed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "C2",
+                "staff": "Manar Sayed Mohammed"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "F3",
+                "staff": "renad mohamed mahmoud elsayed"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Processing Formal and Natural Languages",
+                "subgroup": "C3",
+                "staff": "Manar Sayed Mohammed"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Structural Programming",
+                "subgroup": "F1",
+                "staff": "renad mohamed mahmoud elsayed"
+              }
+            ]
+          },
+          {
+            "day": "Sunday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Computer Architecture",
+                "subgroup": "D5",
+                "staff": "takwa el baz el sayed elsawy"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Computer Architecture",
+                "subgroup": "G3",
+                "staff": "takwa el baz el sayed elsawy"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "G2",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "E1",
+                "staff": "mona anwar mohamed elbirosy"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Architecture",
+                "subgroup": "A3",
+                "staff": "Nouran Emad El-Nemr"
+              }
+            ]
+          },
+          {
+            "day": "Monday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Computer Architecture",
+                "subgroup": "B5",
+                "staff": "Menna-Allah Hazem Ahmed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Computer Architecture",
+                "subgroup": "B3",
+                "staff": "Menna-Allah Hazem Ahmed"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Computer Architecture",
+                "subgroup": "D2",
+                "staff": "Nouran Emad El-Nemr"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Introduction to Computer Systems",
+                "subgroup": "A2",
+                "staff": "FARAH AYMAN ABDALBASSIR FI"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Architecture",
+                "subgroup": "A4",
+                "staff": "Nouran Emad El-Nemr"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Database Management Systems",
+                "subgroup": "C3",
+                "staff": "ahmed abd elhady magd shalehayta"
+              }
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Structural Programming",
+                "subgroup": "A4",
+                "staff": "basmalla mohamed mostafa mohamed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "G3",
+                "staff": "basmalla mohamed mostafa mohamed"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Computational Neuroscience",
+                "subgroup": "A3 Bio",
+                "staff": "renad mohamed mahmoud"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Structural Programming",
+                "subgroup": "E2",
+                "staff": "basmalla mohamed mostafa mohamed"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Embedded Systems and Automation",
+                "subgroup": "A4 Cyber",
+                "staff": "Nada Samir Elsayed Mohamed"
+              }
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "sessions": [
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "B5",
+                "staff": "khulood saeed hares mohamed abdallah mohamed"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "C3",
+                "staff": "takwa el baz el sayed elsawy"
+              }
+            ]
+          },
+          {
+            "day": "Thursday",
+            "sessions": [
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "B1",
+                "staff": "khulood saeed hares mohamed"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "G5",
+                "staff": "khulood saeed hares mohamed"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Cloud Architecture and Computing",
+                "subgroup": "B2 AI Cyber",
+                "staff": "mema gamal abd elkader Hamdy Elsayed"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "lab_name": "Computer Lab 7 (428)",
+        "schedule": [
+          {
+            "day": "Saturday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Computer Graphics and Vision",
+                "subgroup": "B3",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Computer Graphics and Vision",
+                "subgroup": "A1",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "F5",
+                "staff": "takwa el baz el sayed elsawy"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Computer Graphics and Vision",
+                "subgroup": "C1",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Graphics and Vision",
+                "subgroup": "A4",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              }
+            ]
+          },
+          {
+            "day": "Sunday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Computer Architecture",
+                "subgroup": "D1",
+                "staff": "Menna-Allah Hazem Ahmed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Modeling and Simulation",
+                "subgroup": "C2",
+                "staff": "Mariam mohamed el dessouky"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Computer Architecture",
+                "subgroup": "C2",
+                "staff": "Menna-Allah Hazem Ahmed"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Database Management Systems",
+                "subgroup": "E2",
+                "staff": "eman essam abdelmotelb matoweh"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Architecture",
+                "subgroup": "A2",
+                "staff": "Menna-Allah Hazem Ahmed"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Database Management Systems",
+                "subgroup": "E1",
+                "staff": "eman essam abdelmotelb matoweh"
+              }
+            ]
+          },
+          {
+            "day": "Monday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Structural Programming",
+                "subgroup": "B2",
+                "staff": "basmalla mohamed mostafa mohamed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "D4",
+                "staff": "Kareem Adel Mohamed Omar"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Introduction to Artificial Intelligence",
+                "subgroup": "B2",
+                "staff": "menna wisam mohamed elsaid"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Computer Graphics and Vision",
+                "subgroup": "A3",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Computer Graphics and Vision",
+                "subgroup": "A2",
+                "staff": "Nesreen Mohamed Ezz Eldeen"
+              }
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Structural Programming",
+                "subgroup": "A3",
+                "staff": "basmalla mohamed mostafa mohamed"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "D2",
+                "staff": "Mariam mohamed el dessouky"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "B4",
+                "staff": "Mariam mohamed el dessouky"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Embedded Systems and Automation",
+                "subgroup": "A2 AI",
+                "staff": "ahmed mohamed fekry hanha"
+              },
+              {
+                "time": "16:15-17:45",
+                "course": "Computational Neuroscience",
+                "subgroup": "A3",
+                "staff": "Shady Emad Ahmed Abu-Raya"
+              }
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "sessions": [
+              {
+                "time": "11:45-13:15",
+                "course": "Structural Programming",
+                "subgroup": "G4",
+                "staff": "khulood saeed hares mohamed"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Structural Programming",
+                "subgroup": "G2",
+                "staff": "khulood saeed hares mohamed"
+              }
+            ]
+          },
+          {
+            "day": "Thursday",
+            "sessions": [
+              {
+                "time": "08:45-10:15",
+                "course": "Structural Programming",
+                "subgroup": "D1",
+                "staff": "Mariam mohamed el dessouky"
+              },
+              {
+                "time": "10:15-11:45",
+                "course": "Structural Programming",
+                "subgroup": "C1",
+                "staff": "Mariam mohamed el dessouky"
+              },
+              {
+                "time": "11:45-13:15",
+                "course": "Database Management Systems",
+                "subgroup": "B3",
+                "staff": "Esraa Tamer"
+              },
+              {
+                "time": "13:15-14:45",
+                "course": "Database Management Systems",
+                "subgroup": "B2",
+                "staff": "Esraa Tamer"
+              },
+              {
+                "time": "14:45-16:15",
+                "course": "Database Management Systems",
+                "subgroup": "E3",
+                "staff": "Esraa Tamer"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
